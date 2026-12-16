@@ -25,7 +25,11 @@ Gate: /output/entry.txt UTF-8, 1–120 karakter, satu baris.
 
 - Repo: https://github.com/rismzz/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60
 - HEAD final = commit STATUS.md terakhir (lihat laporan builder / git log).
-- Bundle: bundle.tar.gz di direktori entri (tidak ter-commit).
-- Kit check: dicatat di laporan builder; agen utama re-bundle
-  --muse-usage bila thinking_priced gagal.
+- Bundle: bundle.tar.gz di direktori entri (tidak ter-commit),
+  sha256 e1307721d12cc8f8d974508ffb8bfe4638d11df889a6d52b10572e18c8044b7e.
+- Kit check (kit terbaru /tmp): 14 passed, 1 failed, 5 skipped,
+  5 checked at submission; satu-satunya FAIL thinking_priced
+  (0 usage rows sesi builder — agen utama re-bundle --muse-usage
+  setelah sesi builder selesai). thinking_reproduces 57.1% (28/49) PASS,
+  transcripts_run_record PASS, thinking_revised PASS.
 - TIDAK ADA submit yang dijalankan (dilarang untuk builder).
